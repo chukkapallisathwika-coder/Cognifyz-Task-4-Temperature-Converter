@@ -1,0 +1,100 @@
+===============================================================================
+ TEMPERATURE CONVERTER - SAMPLE OUTPUT
+ Cognifyz Software Development Internship - Task 4
+===============================================================================
+
+This file contains sample console sessions of the Temperature Converter
+program. User-typed input is shown after each prompt for clarity.
+
+-------------------------------------------------------------------------------
+SAMPLE RUN 1: Basic Celsius -> Fahrenheit and Fahrenheit -> Celsius conversions
+-------------------------------------------------------------------------------
+
+=============================================
+       WELCOME TO THE TEMPERATURE CONVERTER
+=============================================
+
+---------------------------------------------
+MENU
+1. Celsius to Fahrenheit
+2. Fahrenheit to Celsius
+3. Exit
+---------------------------------------------
+Enter your choice (1-3): 1
+Enter temperature in Celsius: 100
+100.00 C is equal to 212.00 F
+
+---------------------------------------------
+MENU
+1. Celsius to Fahrenheit
+2. Fahrenheit to Celsius
+3. Exit
+---------------------------------------------
+Enter your choice (1-3): 2
+Enter temperature in Fahrenheit: 98.6
+98.60 F is equal to 37.00 C
+
+---------------------------------------------
+MENU
+1. Celsius to Fahrenheit
+2. Fahrenheit to Celsius
+3. Exit
+---------------------------------------------
+Enter your choice (1-3): 3
+
+Thank you for using the Temperature Converter. Goodbye!
+
+-------------------------------------------------------------------------------
+SAMPLE RUN 2: Demonstrating input validation (invalid temperature and
+              invalid menu choice) followed by multiple conversions
+-------------------------------------------------------------------------------
+
+=============================================
+       WELCOME TO THE TEMPERATURE CONVERTER
+=============================================
+
+---------------------------------------------
+MENU
+1. Celsius to Fahrenheit
+2. Fahrenheit to Celsius
+3. Exit
+---------------------------------------------
+Enter your choice (1-3): 1
+Enter temperature in Celsius: abc
+Invalid input. Please enter a valid numeric temperature (e.g., 36.6 or -12).
+Enter temperature in Celsius: 37
+37.00 C is equal to 98.60 F
+
+---------------------------------------------
+MENU
+1. Celsius to Fahrenheit
+2. Fahrenheit to Celsius
+3. Exit
+---------------------------------------------
+Enter your choice (1-3): 4
+Invalid option. Please enter a number between 1 and 3: 2
+Enter temperature in Fahrenheit: 1
+1.00 F is equal to -17.22 C
+
+---------------------------------------------
+MENU
+1. Celsius to Fahrenheit
+2. Fahrenheit to Celsius
+3. Exit
+---------------------------------------------
+Enter your choice (1-3): hello
+Invalid input. Please enter a whole number (1, 2, or 3): 0
+Invalid option. Please enter a number between 1 and 3: 3
+
+Thank you for using the Temperature Converter. Goodbye!
+
+-------------------------------------------------------------------------------
+NOTES
+-------------------------------------------------------------------------------
+- All results are displayed rounded to 2 decimal places, as required.
+- Plain "C" / "F" unit labels are used instead of the degree symbol (deg)
+  to guarantee correct display across all consoles and character encodings
+  (some Windows terminals do not render the Unicode degree symbol properly).
+- The program loops back to the menu automatically after every conversion
+  and only terminates when option 3 (Exit) is selected.
+===============================================================================
